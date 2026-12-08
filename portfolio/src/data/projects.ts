@@ -40,7 +40,7 @@ export const projects: Project[] = [
     type: 'Trabalho de Conclusão de Curso - ETEC',
     description:
       'Aplicativo educacional com realidade aumentada para apoiar o ensino de hardware, integrando aplicação mobile e Unity/Vuforia para exibir um modelo 3D de computador ao escanear um QR Code.',
-    softSkills: ['Trabalho em equipe', 'Comunicação', 'Gestão de Equipe' ,'Criatividade', 'Organização'],
+    softSkills: ['Trabalho em equipe', 'Comunicação', 'Gestão de Equipe', 'Criatividade', 'Organização'],
     softSkillDevelopment:
       'Adquiri essas soft skills durante a organização do TCC, dividindo responsabilidades, validando ideias com o grupo, ajustando a proposta didática e preparando uma solução que precisava ser compreendida também por quem não era da área técnica. Nesse projeto eu consegui desenvolver bem minha softskill de gerenciamento de equipe, por ter conseguido orgazinar e melhorar a performance da equipe',
     role:
@@ -172,7 +172,7 @@ export const projects: Project[] = [
     role:
       'Atuei como Scrum Master da equipe, cuidando da organização da Sprint, do Jira, das user stories, da documentação e dos entregáveis de implantação.',
     techs: ['Node.js', 'TypeScript', 'PostgreSQL', 'RabbitMQ', 'MQTT', 'Redis', 'React', 'Prometheus', 'Grafana', 'Docker'],
-    imageUrl: '/projects/pulso-urbano.svg',
+    imageUrl: '/projects/pulso.png',
     deployUrl: 'https://github.com/ELEMENTARES-DSM/API-4SEMESTRE',
     repoUrl: 'https://github.com/ELEMENTARES-DSM/API-4SEMESTRE',
     featured: true,
