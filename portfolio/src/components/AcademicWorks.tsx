@@ -64,7 +64,7 @@ export default function AcademicWorks() {
                     <div key={item.id} className="compact-card p-5 transition-colors hover:border-[#C9A24D]/30">
                       <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-[#C9A24D]">{item.type}</p>
                       <h4 className="mb-2 font-bold leading-tight text-[#F4F1E8]">{item.title}</h4>
-                      <p className="mb-4 text-sm leading-relaxed text-[#A7ADB7]">{item.results}</p>
+                      <p className="mb-4 text-sm leading-relaxed text-[#A7ADB7]">{item.description}</p>
                       <a
                         href={item.repoUrl}
                         target="_blank"

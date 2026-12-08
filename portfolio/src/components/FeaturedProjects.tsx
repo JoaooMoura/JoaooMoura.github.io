@@ -58,22 +58,6 @@ export default function FeaturedProjects() {
                 </div>
 
                 <div className="grid gap-3 md:grid-cols-2">
-                  <div className="compact-card p-5">
-                    <h5 className="mb-2 font-bold text-[#F4F1E8]">Problema identificado</h5>
-                    <p className="text-sm leading-relaxed text-[#A7ADB7]">{project.problem}</p>
-                  </div>
-                  <div className="compact-card p-5">
-                    <h5 className="mb-2 font-bold text-[#F4F1E8]">Solução desenvolvida</h5>
-                    <p className="text-sm leading-relaxed text-[#A7ADB7]">{project.solution}</p>
-                  </div>
-                  <div className="compact-card p-5">
-                    <h5 className="mb-2 font-bold text-[#F4F1E8]">Metodologia aplicada</h5>
-                    <p className="text-sm leading-relaxed text-[#A7ADB7]">{project.methodology}</p>
-                  </div>
-                  <div className="compact-card p-5">
-                    <h5 className="mb-2 font-bold text-[#F4F1E8]">Desafio técnico</h5>
-                    <p className="text-sm leading-relaxed text-[#A7ADB7]">{project.challenge}</p>
-                  </div>
                   <div className="compact-card p-5 md:col-span-2">
                     <h5 className="mb-3 font-bold text-[#F4F1E8]">Soft skills adquiridas</h5>
                     <div className="mb-3 flex flex-wrap gap-2">
@@ -88,10 +72,6 @@ export default function FeaturedProjects() {
                   <div className="compact-card p-5 md:col-span-2">
                     <h5 className="mb-2 font-bold text-[#F4F1E8]">Minha participação</h5>
                     <p className="text-sm leading-relaxed text-[#A7ADB7]">{project.role}</p>
-                  </div>
-                  <div className="compact-card p-5 md:col-span-2">
-                    <h5 className="mb-2 font-bold text-[#F4F1E8]">Resultado</h5>
-                    <p className="text-sm leading-relaxed text-[#A7ADB7]">{project.results}</p>
                   </div>
                 </div>
 
